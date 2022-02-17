@@ -6,4 +6,4 @@ Aqui está minha documentação
 ---| --- | --- |
 linha A | celula 1A | celula 2B
 
-![image](https://github.com/guilherme-f-oliveira/userAssistanceGuilherme/blob/main/dicas-experiencia-do-usuario-top-728x273.jpg)
+![Usuário exemplo](https://github.com/guilherme-f-oliveira/userAssistanceGuilherme/blob/main/dicas-experiencia-do-usuario-top-728x273.jpg)
